@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow0;
+}
+
+.conatiner {
+    align-items: center;
+  background-color: rgba(255, 255, 0, 0.362);
+  padding: 70px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3),-0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.progress-container {
+    width: 900px;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+
+
+}
+
+.progress-bar-back {
+    position: absolute;
+    height: 4px;
+    width: 100%;
+    background-color:rgb(149, 159, 149);
+    border: none;
+    z-index: -1;
+    margin: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.progress-bar-front {
+    position: absolute;
+    height: 4px;
+    width: 0%;
+    background-color: rgb(46, 153, 46);
+    border: none;
+    margin: 0;
+    z-index: -1;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: 0.5s linear width;
+}
+
+.step {
+    width: 60px;
+    height: 60px;
+    background-color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    color: white;
+    font-weight: bold;
+    border: 4px solid lightgray
+}
+.step i{
+    font-size: 30px;
+}
+.step.checked {
+  color: green;
+  border-color: green;
+background-color: yellowgreen;
+  transition: all 0.4s linear;
+  transition-delay: 0.3s;
+}
+
+.step.checked small {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  font-family: cursive;
+  
+}
+.step.checked i {
+  font-size: 30px;
+}
+small {
+  position: absolute;
+  top: 70px;
+  font-size: 20px;
+  font-family: cursive;
+}
+.btn {
+  background-color: slateblue;
+  border: none;
+  color: white;
+  padding: 25px 25px;
+  margin: 70px 10px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  border-radius: 50px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+.btn i{ 
+    font-size: 30px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+.btn:disabled {
+  background-color:#6B5ACD;
+}
+@media (max-width: 500px) {
+  .progress-container {
+    width: 90vw;
+  }
+}
